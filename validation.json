@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-24T00:18:57.551Z",
+ "generated": "2026-12-01T03:06:52.019Z",
  "days": 30,
  "research": {
   "date": "2026-09-25",
@@ -50,132 +50,132 @@
  "waves": {
   "Atlantic": {
    "1": {
-    "n": 3597,
-    "mae": 0.69,
-    "bias": 0.1,
-    "within1ft": 79.1
+    "n": 3593,
+    "mae": 0.57,
+    "bias": -0.01,
+    "within1ft": 83.5
    },
    "2": {
-    "n": 3597,
-    "mae": 0.74,
-    "bias": 0.08,
-    "within1ft": 76.3
+    "n": 3593,
+    "mae": 0.63,
+    "bias": -0.03,
+    "within1ft": 81.1
    },
    "3": {
-    "n": 3597,
-    "mae": 0.8,
-    "bias": 0.07,
-    "within1ft": 72.9
+    "n": 3593,
+    "mae": 0.69,
+    "bias": -0.02,
+    "within1ft": 78.3
    }
   },
   "Gulf": {
    "1": {
     "n": 1413,
-    "mae": 0.48,
-    "bias": 0.09,
-    "within1ft": 89.1
+    "mae": 0.56,
+    "bias": 0.14,
+    "within1ft": 84.3
    },
    "2": {
     "n": 1413,
-    "mae": 0.51,
-    "bias": 0.06,
-    "within1ft": 87
+    "mae": 0.63,
+    "bias": 0.11,
+    "within1ft": 80.5
    },
    "3": {
     "n": 1413,
-    "mae": 0.63,
+    "mae": 0.72,
     "bias": -0.05,
-    "within1ft": 81.8
+    "within1ft": 75.3
    }
   }
  },
  "wind": {
   "0": {
-   "n": 7171,
-   "windTypeRight": 72.1,
-   "speedMissMph": 2.55,
+   "n": 7163,
+   "windTypeRight": 72.2,
+   "speedMissMph": 2.38,
    "directionMissDeg": 14
   },
   "1": {
-   "n": 7171,
-   "windTypeRight": 63.9,
-   "speedMissMph": 3.13,
-   "directionMissDeg": 20
+   "n": 7163,
+   "windTypeRight": 63.7,
+   "speedMissMph": 2.95,
+   "directionMissDeg": 22
   },
   "2": {
-   "n": 7171,
-   "windTypeRight": 62.1,
-   "speedMissMph": 3.47,
-   "directionMissDeg": 22
+   "n": 7163,
+   "windTypeRight": 61.1,
+   "speedMissMph": 3.24,
+   "directionMissDeg": 25
   }
  },
  "surf": {
   "0": {
    "n": 510,
-   "mae": 1.11,
-   "bias": 0.22,
-   "within15": 74.1,
+   "mae": 0.97,
+   "bias": 0.01,
+   "within15": 78.8,
    "bands": {
     "0-4 ft": {
-     "n": 317,
-     "mae": 0.83,
-     "within15": 83.6
+     "n": 365,
+     "mae": 0.8,
+     "within15": 84.4
     },
     "4-6 ft": {
-     "n": 100,
-     "mae": 1.48,
-     "within15": 64
+     "n": 93,
+     "mae": 1.46,
+     "within15": 63.4
     },
     "6+ ft": {
-     "n": 93,
-     "mae": 1.67,
-     "within15": 52.7
+     "n": 52,
+     "mae": 1.3,
+     "within15": 67.3
     }
    }
   },
   "1": {
    "n": 510,
-   "mae": 1.11,
-   "bias": 0.27,
-   "within15": 73.3,
+   "mae": 0.95,
+   "bias": 0.04,
+   "within15": 78.4,
    "bands": {
     "0-4 ft": {
-     "n": 317,
-     "mae": 0.82,
-     "within15": 83.3
+     "n": 365,
+     "mae": 0.79,
+     "within15": 84.1
     },
     "4-6 ft": {
-     "n": 100,
-     "mae": 1.41,
-     "within15": 65
+     "n": 93,
+     "mae": 1.38,
+     "within15": 63.4
     },
     "6+ ft": {
-     "n": 93,
-     "mae": 1.8,
-     "within15": 48.4
+     "n": 52,
+     "mae": 1.28,
+     "within15": 65.4
     }
    }
   },
   "2": {
    "n": 510,
-   "mae": 1.12,
-   "bias": 0.25,
-   "within15": 72.9,
+   "mae": 0.96,
+   "bias": 0,
+   "within15": 79,
    "bands": {
     "0-4 ft": {
-     "n": 317,
-     "mae": 0.81,
-     "within15": 83.9
+     "n": 365,
+     "mae": 0.79,
+     "within15": 84.7
     },
     "4-6 ft": {
-     "n": 100,
-     "mae": 1.53,
-     "within15": 62
+     "n": 93,
+     "mae": 1.47,
+     "within15": 66.7
     },
     "6+ ft": {
-     "n": 93,
-     "mae": 1.75,
-     "within15": 47.3
+     "n": 52,
+     "mae": 1.26,
+     "within15": 61.5
     }
    }
   }
